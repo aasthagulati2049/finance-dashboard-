@@ -2,10 +2,6 @@
 
 > **Your money, clearly.** An elegant, responsive, and secure personal finance dashboard built completely with vanilla technologies to help users monitor balances, organize budgets, review visual cashflow analytics, and consult a smart financial AI guide.
 
-## 🚀 Live Demo
-
-You can access the live, mobile-responsive application here:
-👉 **[FinTrack Live Dashboard](https://aasthagulati2049.github.io/finance-dashboard-/)**
 
 ---
 
